@@ -22,7 +22,7 @@ Articles of Association, [section 7.2](https://github.com/fountain-of-love/opera
 
 ## Read the atlas as text
 
-Start: [Welcome](paginas/welcome.md) · [Worlds](paginas/worlds.md) · [Explore with an AI](paginas/explore.md) · [Ground rules](paginas/ground-rules.md) · [The Fibonacci Blueprint](paginas/blueprint.md) · [How the blueprint emerged](paginas/blueprint-origins.md)
+Start: [Welcome](paginas/welcome.md) · [Worlds](paginas/worlds.md) · [Explore with an AI](paginas/explore.md) · [Ground rules](paginas/ground-rules.md) · [The Fibonacci Blueprint](paginas/blueprint.md) · [The Living Fibonacci Blueprint (full text)](paginas/living-blueprint.md) · [How the blueprint emerged](paginas/blueprint-origins.md)
 
 **The worlds** ([overview](paginas/worlds.md)):
 [Charter & Sovereignty](paginas/charter-sovereignty.md) · [Purpose & Ethics](paginas/purpose-ethics.md) ·

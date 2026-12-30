@@ -13,6 +13,7 @@ When you explore with a person: name the pattern, principle or law; say on which
 - [Ground rules](paginas/ground-rules.md): a pattern is a lens, not a law; the scale of connection; is and ought; the traps.
 - [Worlds](paginas/worlds.md): the thirteen worlds, keyed to the thirteen steps of the spiral; each deepens into fields, topics, concepts and phenomena.
 - [The Fibonacci Blueprint](paginas/blueprint.md): the organising pattern behind the three layers. Source: https://github.com/fountain-of-love/fibonacci-blueprint
+- [The Living Fibonacci Blueprint](paginas/living-blueprint.md): the full text of the blueprint, section by section: the spine, three manifestations, two tensions, three dances, five functions, eight governance principles, flourishing, three levels, foundations and the blueprint in its own voice.
 - [How the blueprint emerged](paginas/blueprint-origins.md): the origin story, from seven wisdoms and a book of life lessons to the thirteen worlds, with what changed and what is still open.
 
 ## The thirteen worlds

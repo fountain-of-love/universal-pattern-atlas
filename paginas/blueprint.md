@@ -18,6 +18,8 @@ One organising pattern that runs through all three layers. It organises them, co
 
 **[The three layers](#blueprint-layers)** · [How it emerged](blueprint-origins.md) · [The source](https://github.com/fountain-of-love/fibonacci-blueprint)
 
+[Discover the blueprint →](living-blueprint.md)
+
 <!-- #blueprint-layers .lijst vorm=vlakken kort="Three layers" -->
 *Direction · Movement · Form*
 

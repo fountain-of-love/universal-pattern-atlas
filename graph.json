@@ -101,6 +101,12 @@
    "level": 0
   },
   {
+   "id": "living-blueprint",
+   "titel": "The Living Fibonacci Blueprint",
+   "type": "orientation",
+   "level": 0
+  },
+  {
    "id": "blueprint-origins",
    "titel": "How the blueprint emerged",
    "type": "orientation",
@@ -1104,6 +1110,11 @@
   },
   {
    "from": "blueprint",
+   "to": "living-blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
    "to": "atlas",
    "kind": "links-to"
   },
@@ -1115,6 +1126,16 @@
   {
    "from": "blueprint",
    "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "living-blueprint",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "living-blueprint",
+   "to": "blueprint-origins",
    "kind": "links-to"
   },
   {
