@@ -128,6 +128,38 @@ The Fibonacci numbers give the blueprint an organising grammar. They do not prov
 
 Those claims stay open to examination, under the blueprint's own governance. The same holds for the thirteen patterns, the thirteen principles, the thirteen laws and the thirteen worlds.
 
+<!-- #blueprint-recurring .kaarten vorm=tegels kort="Recurring" -->
+*One page per stage*
+
+## The blueprint, recurring
+
+Each stage of the spine, held against many fields at once: a matrix of positions and worlds. Open a tile to see why it sits where it does, with examples.
+
+<!-- icoon=weegschaal meer="Open the matrix" -->
+### [2 · Two tensions](recurring-tensions.md)
+
+Possibility, actuality, stability and change, across ten fields.
+
+<!-- icoon=ringen meer="Open the matrix" -->
+### [3 · Three dances](recurring-dances.md)
+
+Form, movement and direction, across sixteen fields.
+
+<!-- icoon=tandwiel meer="Open the matrix" -->
+### [5 · Five functions](recurring-functions.md)
+
+Inference, design, coordination, orchestration and execution, across thirteen fields.
+
+<!-- icoon=zuil meer="Open the matrix" -->
+### [8 · Eight principles](recurring-governance.md)
+
+Right view to right concentration, across six fields.
+
+<!-- icoon=zon meer="Open the matrix" -->
+### [13 · The cycle of flourishing](recurring-cycle.md)
+
+Thirteen steps, from blueprint back to blueprint, across many fields.
+
 <!-- #blueprint-thread .slot kort="Thread" -->
 ## Follow the thread
 

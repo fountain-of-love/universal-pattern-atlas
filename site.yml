@@ -37,6 +37,12 @@ paginas:
   - blueprint
   - living-blueprint
   - blueprint-origins
+  # The blueprint, recurring: one matrix page per stage (positions × fields)
+  - recurring-tensions
+  - recurring-dances
+  - recurring-functions
+  - recurring-governance
+  - recurring-cycle
   - worlds
   # The thirteen worlds, on the thirteen steps of the spiral (s.00 to s.05-5)
   - charter-sovereignty

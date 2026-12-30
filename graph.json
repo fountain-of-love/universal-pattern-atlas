@@ -113,6 +113,355 @@
    "level": 0
   },
   {
+   "id": "recurring-tensions",
+   "titel": "Two tensions, many worlds",
+   "type": "matrix",
+   "stage": 2,
+   "dimensions": [
+    {
+     "label": "The blueprint",
+     "source": "The Living Fibonacci Blueprint, two tensions",
+     "status": "supported"
+    },
+    {
+     "label": "This atlas",
+     "source": "the atlas's blueprint page, the spine applied",
+     "status": "supported"
+    },
+    {
+     "label": "Association charter",
+     "source": "observed-universal-laws, guiding principles of the association (article 2)",
+     "status": "supported"
+    },
+    {
+     "label": "Person",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Living things",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Software",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Economy",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Science",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Ecosystem",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Culture",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    }
+   ]
+  },
+  {
+   "id": "recurring-dances",
+   "titel": "Three mediators, many worlds",
+   "type": "matrix",
+   "stage": 3,
+   "dimensions": [
+    {
+     "label": "Keyboard symbols",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Balance",
+     "source": "observed-universal-laws, triad pattern (field still to be named)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Person",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Body",
+     "source": "observed-universal-laws, triad pattern, person levels",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Mind",
+     "source": "observed-universal-laws, triad pattern, person levels",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Soul",
+     "source": "observed-universal-laws, triad pattern, person levels",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Technology",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Hardware",
+     "source": "observed-universal-laws, triad pattern, technology levels",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Organisation",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Pure Conscious Love",
+     "source": "the author's signature (pure, a genuine intention from the soul; conscious, present attention of the mind; love, acting in connection with the heart)",
+     "status": "supported"
+    },
+    {
+     "label": "Threefold training",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Three Jewels",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Tao",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Golden Circle",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Systems lens",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Computing",
+     "source": "observed-universal-laws, triad pattern",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    }
+   ]
+  },
+  {
+   "id": "recurring-functions",
+   "titel": "Five functions, many worlds",
+   "type": "matrix",
+   "stage": 5,
+   "dimensions": [
+    {
+     "label": "The blueprint",
+     "source": "The Living Fibonacci Blueprint, five functions",
+     "status": "supported"
+    },
+    {
+     "label": "This atlas",
+     "source": "the atlas's blueprint page, the spine applied",
+     "status": "supported"
+    },
+    {
+     "label": "Five Wisdom Buddhas",
+     "source": "observed-universal-laws, pentad pattern (provisional pairings)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Five wisdoms",
+     "source": "observed-universal-laws, pentad pattern, transformation row (provisional)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Nature element",
+     "source": "observed-universal-laws, pentad pattern (provisional)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "IT law",
+     "source": "observed-universal-laws, universal laws mapping (provisional)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Universal law",
+     "source": "proposed, by the shared numbering of the IT laws and the thirteen laws",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Society",
+     "source": "observed-universal-laws, universal laws mapping (provisional); worlds proposed",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "CPU",
+     "source": "observed-universal-laws, pentad pattern (exploratory)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Physics",
+     "source": "observed-universal-laws, pentad pattern (provisional)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Organisation",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Kitchen",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Human senses",
+     "source": "observed-universal-laws, pentad pattern (listed, unmapped)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    }
+   ]
+  },
+  {
+   "id": "recurring-governance",
+   "titel": "Eight principles, many worlds",
+   "type": "matrix",
+   "stage": 8,
+   "dimensions": [
+    {
+     "label": "Eightfold Path",
+     "source": "the Noble Eightfold Path, as named in observed-universal-laws",
+     "status": "supported"
+    },
+    {
+     "label": "The blueprint",
+     "source": "The Living Fibonacci Blueprint, eight governance principles",
+     "status": "supported"
+    },
+    {
+     "label": "IT law",
+     "source": "observed-universal-laws, universal laws mapping (provisional)",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Universal law",
+     "source": "proposed, by the shared numbering of the IT laws and the thirteen laws",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Society",
+     "source": "observed-universal-laws, universal laws mapping (provisional); worlds proposed",
+     "status": "proposed",
+     "by": "observed-universal-laws"
+    },
+    {
+     "label": "Person",
+     "source": "proposed",
+     "status": "proposed",
+     "by": "claude"
+    }
+   ]
+  },
+  {
+   "id": "recurring-cycle",
+   "titel": "The cycle, recurring",
+   "type": "matrix",
+   "stage": 13,
+   "dimensions": [
+    {
+     "label": "Law",
+     "source": "the atlas's thirteen laws, kept in their own numbering",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Pattern",
+     "source": "the atlas's thirteen patterns, placed by meaning",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Principle",
+     "source": "the atlas's thirteen principles of flourishing, placed by meaning",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "Pillar",
+     "source": "the atlas's thirteen worlds, each keyed to its step of the spiral (docs/ARCHITECTURE.md, section 4)",
+     "status": "supported"
+    },
+    {
+     "label": "Greek god",
+     "source": "the author's working notes, the twelve keys read in order from key 0 to key 12",
+     "status": "proposed",
+     "by": "the author"
+    },
+    {
+     "label": "Roman god",
+     "source": "the author's working notes, the twelve keys read in order from key 0 to key 12",
+     "status": "proposed",
+     "by": "the author"
+    },
+    {
+     "label": "Tribe",
+     "source": "the author's notes on Israel's tribes, with thirteen tribes placed by meaning",
+     "status": "proposed",
+     "by": "claude"
+    },
+    {
+     "label": "IT law",
+     "source": "observed-universal-laws by the Fountain of Love, the 13 laws of IT systems (W I to W XIII), placed by meaning",
+     "status": "proposed",
+     "by": "claude"
+    }
+   ]
+  },
+  {
    "id": "worlds",
    "titel": "Worlds",
    "type": "orientation",
@@ -1115,6 +1464,31 @@
   },
   {
    "from": "blueprint",
+   "to": "recurring-tensions",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "recurring-dances",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "recurring-functions",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "recurring-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "recurring-cycle",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
    "to": "atlas",
    "kind": "links-to"
   },
@@ -1151,6 +1525,766 @@
   {
    "from": "blueprint-origins",
    "to": "archetypical-journey",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "blueprint-origins",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "business-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "tides",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "living-charter",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "laws-of-software",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "uncertainty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "predator-prey-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "twelve-keys",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "recurring-dances",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-tensions",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "eightfold-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "rhythm",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "recurring-tensions",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-dances",
+   "to": "recurring-functions",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "living-charter",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "business-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "tides",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "transformation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "laws-of-software",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "infrastructure-habitat",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "manufacture-craft",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "energy-systems",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "information-media",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "recurring-dances",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-functions",
+   "to": "recurring-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "eightfold-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "purpose-ethics",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "information-media",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "governance-commons",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "manufacture-craft",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "care-wellbeing",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "circadian-rhythms",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "recurring-functions",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-governance",
+   "to": "recurring-cycle",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "emergence",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "living-charter",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "twelve-keys",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "transformation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "purpose-ethics",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "systematics",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "circadian-rhythms",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "rhythm",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "care-wellbeing",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "infrastructure-habitat",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "predator-prey-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "geometry",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "manufacture-craft",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "tides",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "energy-systems",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "information-media",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "differentiation",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "uncertainty",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "governance-commons",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "eightfold-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "diversity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "scaling",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "business-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "recurring-cycle",
+   "to": "recurring-governance",
    "kind": "links-to"
   },
   {

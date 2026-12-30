@@ -15,6 +15,11 @@ When you explore with a person: name the pattern, principle or law; say on which
 - [The Fibonacci Blueprint](paginas/blueprint.md): the organising pattern behind the three layers. Source: https://github.com/fountain-of-love/fibonacci-blueprint
 - [The Living Fibonacci Blueprint](paginas/living-blueprint.md): the full text of the blueprint, section by section: the spine, three manifestations, two tensions, three dances, five functions, eight governance principles, flourishing, three levels, foundations and the blueprint in its own voice.
 - [How the blueprint emerged](paginas/blueprint-origins.md): the origin story, from seven wisdoms and a book of life lessons to the thirteen worlds, with what changed and what is still open.
+- [2 · Two tensions, many worlds](paginas/recurring-tensions.md): a matrix of possibility, actuality, stability and change across ten fields, each tile explained with examples.
+- [3 · Three mediators, many worlds](paginas/recurring-dances.md): a matrix of form, movement and direction across sixteen fields from the triad pattern, and how the mediators may relate to the dances.
+- [5 · Five functions, many worlds](paginas/recurring-functions.md): a matrix of inference, design, coordination, orchestration and execution across thirteen fields, from Wisdom Buddhas to a processor and a kitchen.
+- [8 · Eight principles, many worlds](paginas/recurring-governance.md): a matrix of the eight governance principles across the Eightfold Path, the blueprint, IT laws, the universal laws, society and a person.
+- [13 · The cycle of flourishing, many worlds](paginas/recurring-cycle.md): a matrix of the thirteen steps of the cycle of flourishing across many fields.
 
 ## The thirteen worlds
 
