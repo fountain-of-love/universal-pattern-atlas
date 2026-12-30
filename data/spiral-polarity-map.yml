@@ -1,0 +1,85 @@
+view:
+  id: spiral.polarity.map
+  version: 1.2
+  status: ready
+  compatible_with: [schema_unified_1_0, spiral_continuum_1_0]
+  description: >
+    Machine-readable polarity map defining Light (outward spiral) and Shadow (inward spiral)
+    terms for each entity within the Fibonacci Journey. Enables dual-mode visualization,
+    coherence scoring, and phase alignment in AI or systemic simulations.
+
+# ------------------------------------------------------------
+# I. STAGES — Archetypical Poles
+# ------------------------------------------------------------
+stages:
+  stage-0:  { light: Potentialization,  shadow: Negation,        resonance: "Latent potential vs annihilation." }
+  stage-1a: { light: Origination,       shadow: Dissolution,     resonance: "Birth and decay as initiation cycle." }
+  stage-1b: { light: Replication,       shadow: Suppression,     resonance: "Echo and silence tension." }
+  stage-2:  { light: Equilibration,     shadow: Destabilization, resonance: "Balance amid fluctuation." }
+  stage-3:  { light: Integration,       shadow: Fragmentation,   resonance: "Coherence versus scattering." }
+  stage-5:  { light: Orchestration,     shadow: Chaos,           resonance: "Order in tension with disorder." }
+  stage-8:  { light: Amplification,     shadow: Diminution,      resonance: "Signal expansion vs fading." }
+  stage-13: { light: Unification,       shadow: Dissociation,    resonance: "Return to unity or isolation." }
+
+# ------------------------------------------------------------
+# II. INTERVALS — Relational Dynamics
+# ------------------------------------------------------------
+intervals:
+  interval-1-1:    { light: Ignition,        shadow: Extinction,      resonance: "Spark that begins or flame that dies." }
+  interval-1-2:    { light: Stabilization,   shadow: Destabilization, resonance: "Forming or unraveling structure." }
+  interval-2-3:    { light: Conjugation,     shadow: Separation,      resonance: "Union vs division dynamics." }
+  interval-3-5:    { light: Crystallization, shadow: Dissolution,     resonance: "Solidifying or melting of form." }
+  interval-5-8:    { light: Integration,     shadow: Fragmentation,   resonance: "Systemic coherence vs decay." }
+  interval-8-13:   { light: Consolidation,   shadow: Decay,           resonance: "Mature cohesion vs entropy." }
+  interval-13-null: { light: Completion,      shadow: Incompletion,    resonance: "Closure vs open cycle." }
+
+# ------------------------------------------------------------
+# III. STEPS — Micro-Gestures of Change
+# ------------------------------------------------------------
+steps:
+  step-0:   { light: "Void / Chaos",  shadow: Form,         resonance: "Emptiness giving birth to pattern." }
+  step-1a:  { light: Invitation,      shadow: Rejection,    resonance: "Call to engage or barrier to entry." }
+  step-1b:  { light: Reaction,        shadow: Withdrawal,   resonance: "Responsive motion or retreat." }
+  step-2-1: { light: Motion,          shadow: Stillness,    resonance: "Movement versus pause." }
+  step-2-2: { light: Comprehension,   shadow: Ignorance,    resonance: "Insight versus blindness." }
+  step-3-1: { light: Fusion,          shadow: Separation,   resonance: "Union achieved or maintained division." }
+  step-3-2: { light: Composition,     shadow: Disorder,     resonance: "Crafted synthesis versus chaos." }
+  step-3-3: { light: Fluxion,         shadow: Stagnation,   resonance: "Flow versus arrested motion." }
+  step-5-1: { light: Intention,       shadow: Aimlessness,  resonance: "Directed will or scattered impulse." }
+  step-5-2: { light: Perception,      shadow: Oblivion,     resonance: "Attunement versus unawareness." }
+  step-5-3: { light: Action,          shadow: Paralysis,    resonance: "Doing versus inability to act." }
+  step-5-4: { light: Expression,      shadow: Repression,   resonance: "Voice versus silence." }
+  step-5-5: { light: Translation,     shadow: Obfuscation,  resonance: "Clarity of meaning versus distortion." }
+
+# ------------------------------------------------------------
+# IV. PASSAGES — Transitional Narratives
+# ------------------------------------------------------------
+passages:
+  passage-1-1:    { light: "Ignition Passage",        shadow: "Extinction Passage",        resonance: "Initiation or burnout." }
+  passage-1-2:    { light: "Stabilization Passage",   shadow: "Destabilization Passage",   resonance: "Grounding versus unraveling." }
+  passage-2-3:    { light: "Conjugation Passage",     shadow: "Separation Passage",        resonance: "Connection versus estrangement." }
+  passage-3-5:    { light: "Crystallization Passage", shadow: "Dissolution Passage",       resonance: "Order forming or melting." }
+  passage-5-8:    { light: "Integration Passage",     shadow: "Fragmentation Passage",     resonance: "Coherence versus breakdown." }
+  passage-8-13:   { light: "Consolidation Passage",   shadow: "Collapse Passage",          resonance: "Structural hold or implosion." }
+  passage-13-null: { light: "Completion Passage",      shadow: "Incompletion Passage",      resonance: "Fulfillment versus open loop." }
+
+# ------------------------------------------------------------
+# V. PATHS — Systemic Loops
+# ------------------------------------------------------------
+paths:
+  path-1: { light: "Initiation Arc",      shadow: "Suppression Arc",      resonance: "Courage to begin versus fear that prevents." }
+  path-2: { light: "Stabilization Arc",   shadow: "Destabilization Arc",  resonance: "Establishing continuity or facing collapse." }
+  path-3: { light: "Crystallization Arc", shadow: "Dissolution Arc",      resonance: "Stable form versus disintegration." }
+  path-4: { light: "Integration Arc",     shadow: "Fragmentation Arc",    resonance: "Synthesis versus dissonance." }
+
+# ------------------------------------------------------------
+# VI. NOTES
+# ------------------------------------------------------------
+notes:
+  interpretation: >
+    Each pair expresses energetic complementarity rather than moral dualism.
+    The outward (Light) spiral expands potential and structure;
+    the inward (Shadow) spiral internalizes, integrates, or dissolves it.
+    Both are essential for self-regulation, evolution, and systemic coherence.
+  mappings-available: [stages, intervals, steps, passages, paths]
+  total-entities: 50

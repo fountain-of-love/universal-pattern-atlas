@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universal Pattern Atlas</title>
+<meta name="description" content="An open atlas of patterns that recur across nature, mind, society and technology, written to be explored with an AI.">
+<script>
+  /* The sjabloon draws this site; it is not part of this repository (docs/adr/0001-site-via-sjabloon.md).
+     While developing it comes from a local copy on port 8772; once published, from the organisation's own copy at
+     /sjabloon/ on fountain-of-love.github.io, the same origin as this project site. */
+  const SJABLOON = ['localhost', '127.0.0.1'].includes(location.hostname)
+    ? 'http://localhost:8772/'
+    : '/sjabloon/';
+  document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: SJABLOON + 'css/sjabloon.css' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#inhoud">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><i data-merk></i><span data-naam>Universal Pattern Atlas</span></a>
+  <nav aria-label="Hoofdmenu"></nav>
+</div></header>
+<main id="inhoud">
+  <noscript><div class="band"><div class="wrap"><h1>Universal Pattern Atlas</h1><p>Read the atlas as text: <a href="llms.txt">llms.txt</a>.</p></div></div></noscript>
+</main>
+<footer class="band"></footer>
+<!-- Everything above is the shell; the content lives in site.yml and paginas/*.md, the sjabloon draws it. -->
+<script>
+  /* If the sjabloon cannot be reached, say so and point to the text instead of leaving an empty page. */
+  document.body.append(Object.assign(document.createElement('script'), {
+    src: SJABLOON + 'sjabloon.js', async: false,
+    onerror: () => document.getElementById('inhoud').innerHTML =
+      `<div class="band"><div class="wrap"><h1>Universal Pattern Atlas</h1><p>The site could not load its layout from ${SJABLOON}. Read the atlas as text: <a href="llms.txt">llms.txt</a>.</p></div></div>`
+  }));
+</script>
+</body>
+</html>

@@ -1,0 +1,3218 @@
+{
+ "name": "Universal Pattern Atlas",
+ "specification": "docs/ARCHITECTURE.md",
+ "vocabulary": {
+  "rungs": [
+   "resemblance",
+   "structural-analogy",
+   "functional-correspondence",
+   "mathematical-correspondence",
+   "shared-mechanism"
+  ],
+  "statuses": [
+   "proposed",
+   "supported",
+   "tested",
+   "contested"
+  ],
+  "strengths": [
+   "primary",
+   "strong",
+   "weak"
+  ],
+  "types": [
+   "orientation",
+   "layer",
+   "world",
+   "field",
+   "topic",
+   "concept",
+   "phenomenon",
+   "investigation",
+   "pattern",
+   "principle",
+   "law",
+   "matrix"
+  ],
+  "levels": [
+   "0",
+   "1a",
+   "1b",
+   "2",
+   "3",
+   "5",
+   "8",
+   "13"
+  ],
+  "coils": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "stages": [
+   "intent",
+   "direction",
+   "field",
+   "tensions",
+   "dances",
+   "functions",
+   "governance",
+   "flourishing"
+  ],
+  "readingStates": [
+   "source",
+   "confirmed",
+   "imputed",
+   "blank",
+   "inconsistent"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "welcome",
+   "titel": "Welcome",
+   "type": "orientation",
+   "level": 0
+  },
+  {
+   "id": "atlas",
+   "titel": "Patterns",
+   "type": "layer",
+   "level": "1a"
+  },
+  {
+   "id": "flourishing",
+   "titel": "Flourishing",
+   "type": "layer",
+   "level": "1a"
+  },
+  {
+   "id": "laws",
+   "titel": "Laws",
+   "type": "layer",
+   "level": "1a"
+  },
+  {
+   "id": "blueprint",
+   "titel": "Blueprint",
+   "type": "orientation",
+   "level": 0
+  },
+  {
+   "id": "blueprint-origins",
+   "titel": "How the blueprint emerged",
+   "type": "orientation",
+   "level": 0
+  },
+  {
+   "id": "worlds",
+   "titel": "Worlds",
+   "type": "orientation",
+   "level": "1b"
+  },
+  {
+   "id": "charter-sovereignty",
+   "titel": "Charter & Sovereignty",
+   "type": "world",
+   "level": "1b",
+   "coil": 0,
+   "step": "s.00",
+   "fields": [
+    "founding-charters",
+    "consent-legitimacy",
+    "rights",
+    "mission-intent",
+    "sovereignty"
+   ]
+  },
+  {
+   "id": "purpose-ethics",
+   "titel": "Purpose & Ethics",
+   "type": "world",
+   "level": "1b",
+   "coil": 1,
+   "step": "s.01a",
+   "fields": [
+    "ethics-moral-philosophy",
+    "wisdom-traditions",
+    "esoterica-mysticism",
+    "codes-duties"
+   ]
+  },
+  {
+   "id": "knowledge-science",
+   "titel": "Knowledge & Science",
+   "type": "world",
+   "level": "1b",
+   "coil": 1,
+   "step": "s.01b",
+   "fields": [
+    "mathematics",
+    "geometry",
+    "physics",
+    "chemistry-biology",
+    "philosophy",
+    "consciousness"
+   ]
+  },
+  {
+   "id": "care-wellbeing",
+   "titel": "Care & Wellbeing",
+   "type": "world",
+   "level": "1b",
+   "coil": 2,
+   "step": "s.02-1",
+   "fields": [
+    "health-medicine",
+    "body-clocks",
+    "mental-health",
+    "safety",
+    "care-work"
+   ]
+  },
+  {
+   "id": "infrastructure-habitat",
+   "titel": "Infrastructure & Habitat",
+   "type": "world",
+   "level": "1b",
+   "coil": 2,
+   "step": "s.02-2",
+   "fields": [
+    "housing",
+    "mobility",
+    "public-works",
+    "cities",
+    "water-sanitation"
+   ]
+  },
+  {
+   "id": "land-ecology",
+   "titel": "Land & Ecology",
+   "type": "world",
+   "level": "1b",
+   "coil": 3,
+   "step": "s.03-1",
+   "fields": [
+    "ecology",
+    "oceans-coasts",
+    "climate-earth-systems",
+    "soil-agriculture",
+    "biodiversity"
+   ]
+  },
+  {
+   "id": "manufacture-craft",
+   "titel": "Manufacture & Craft",
+   "type": "world",
+   "level": "1b",
+   "coil": 3,
+   "step": "s.03-2",
+   "fields": [
+    "materials",
+    "craft",
+    "production-standards",
+    "architecture-design"
+   ]
+  },
+  {
+   "id": "energy-systems",
+   "titel": "Energy Systems",
+   "type": "world",
+   "level": "1b",
+   "coil": 3,
+   "step": "s.03-3",
+   "fields": [
+    "generation",
+    "grids",
+    "storage",
+    "thermodynamics"
+   ]
+  },
+  {
+   "id": "information-media",
+   "titel": "Information & Media",
+   "type": "world",
+   "level": "1b",
+   "coil": 5,
+   "step": "s.05-1",
+   "fields": [
+    "records-archives",
+    "libraries",
+    "media-channels",
+    "signal-noise"
+   ]
+  },
+  {
+   "id": "technology-ai",
+   "titel": "Technology & AI",
+   "type": "world",
+   "level": "1b",
+   "coil": 5,
+   "step": "s.05-2",
+   "fields": [
+    "computing",
+    "artificial-intelligence",
+    "platforms",
+    "digital-integrity"
+   ]
+  },
+  {
+   "id": "governance-commons",
+   "titel": "Governance & Commons",
+   "type": "world",
+   "level": "1b",
+   "coil": 5,
+   "step": "s.05-3",
+   "fields": [
+    "law",
+    "civic-coordination",
+    "commons",
+    "leadership"
+   ]
+  },
+  {
+   "id": "culture-education",
+   "titel": "Culture & Education",
+   "type": "world",
+   "level": "1b",
+   "coil": 5,
+   "step": "s.05-4",
+   "fields": [
+    "story-language",
+    "art",
+    "music",
+    "learning-schools",
+    "skills-of-mind"
+   ]
+  },
+  {
+   "id": "economy-exchange",
+   "titel": "Economy & Exchange",
+   "type": "world",
+   "level": "1b",
+   "coil": 5,
+   "step": "s.05-5",
+   "fields": [
+    "markets",
+    "money-credit",
+    "macroeconomics",
+    "reciprocity-gift",
+    "entrepreneurship"
+   ]
+  },
+  {
+   "id": "business-cycles",
+   "titel": "Business cycles",
+   "type": "concept",
+   "world": "economy-exchange",
+   "level": 5,
+   "spine": [
+    "economy-exchange",
+    "macroeconomics",
+    "economic-cycles"
+   ]
+  },
+  {
+   "id": "predator-prey-cycles",
+   "titel": "Predator–prey cycles",
+   "type": "concept",
+   "world": "land-ecology",
+   "level": 5,
+   "spine": [
+    "land-ecology",
+    "ecology",
+    "population-dynamics"
+   ]
+  },
+  {
+   "id": "circadian-rhythms",
+   "titel": "Circadian rhythms",
+   "type": "concept",
+   "world": "care-wellbeing",
+   "level": 5,
+   "spine": [
+    "care-wellbeing",
+    "body-clocks"
+   ]
+  },
+  {
+   "id": "tides",
+   "titel": "Tides",
+   "type": "phenomenon",
+   "world": "land-ecology",
+   "level": 8,
+   "spine": [
+    "land-ecology",
+    "oceans-coasts",
+    "tides"
+   ]
+  },
+  {
+   "id": "living-charter",
+   "titel": "A charter that carries its values",
+   "type": "phenomenon",
+   "world": "charter-sovereignty",
+   "level": 8,
+   "spine": [
+    "charter-sovereignty",
+    "founding-charters"
+   ],
+   "blueprint": {
+    "intent": {
+     "state": "source",
+     "value": "To bring consciousness, community and technology into balance (article 3)."
+    },
+    "direction": {
+     "state": "source",
+     "value": "Connect innovation with integrity: digital, social, and legal, economic and cultural innovation (article 3.2)."
+    },
+    "field": {
+     "state": "source",
+     "value": "A clear identity, a permanent home with room to move, and members held in a shared field of trust (articles 1, 2 and 4)."
+    },
+    "tensions": {
+     "state": "imputed",
+     "by": "claude",
+     "value": "Stability against change is named as rootedness and agility (article 2); possibility against actuality is not named. Proposed: the living-document clause (7.4) and constitutional recalibration (11.8) give it form."
+    },
+    "dances": {
+     "state": "imputed",
+     "by": "claude",
+     "value": "The association learns through action, shares through listening and grows through feedback (article 9). Proposed reading: listening attunes, feedback composes, action expresses."
+    },
+    "functions": {
+     "state": "blank",
+     "value": "The charter names its organs (general meeting, board, steering committee) but not five functions. Which organ infers, designs, coordinates, orchestrates and executes?"
+    },
+    "governance": {
+     "state": "source",
+     "value": "The thirteen laws as an ethical compass (article 7), and a learning culture of oversight, restoration and recalibration (article 11)."
+    },
+    "flourishing": {
+     "state": "source",
+     "value": "What is born from love returns in love (article 12); every completion is the beginning of something new (article 13)."
+    }
+   }
+  },
+  {
+   "id": "eightfold-governance",
+   "titel": "Five wisdoms and an eightfold path",
+   "type": "phenomenon",
+   "world": "purpose-ethics",
+   "level": 8,
+   "spine": [
+    "purpose-ethics",
+    "wisdom-traditions"
+   ]
+  },
+  {
+   "id": "systematics",
+   "titel": "Systematics: meaning in number",
+   "type": "phenomenon",
+   "world": "knowledge-science",
+   "level": 8,
+   "spine": [
+    "knowledge-science",
+    "philosophy"
+   ]
+  },
+  {
+   "id": "twelve-keys",
+   "titel": "Twelve keys: myths of becoming",
+   "type": "phenomenon",
+   "world": "culture-education",
+   "level": 8,
+   "spine": [
+    "culture-education",
+    "story-language"
+   ]
+  },
+  {
+   "id": "laws-of-software",
+   "titel": "Thirteen laws for software",
+   "type": "phenomenon",
+   "world": "technology-ai",
+   "level": 8,
+   "spine": [
+    "technology-ai",
+    "computing"
+   ]
+  },
+  {
+   "id": "archetypical-journey",
+   "titel": "The archetypical journey",
+   "type": "phenomenon",
+   "world": "knowledge-science",
+   "level": 8,
+   "spine": [
+    "knowledge-science",
+    "geometry"
+   ],
+   "blueprint": {
+    "intent": {
+     "state": "source",
+     "value": "An eternal invitation stirs: a hidden spark in the void, carrying infinite promise (the Initial Seed, station 0). The formula, song and mandala number the seed I, not 0."
+    },
+    "direction": {
+     "state": "source",
+     "value": "From dependence through independence and interdependence to generative integration, along four paths: Emergence, Deconstruction, Synthesis and Generative Wisdom. Within the seed, the flower already sleeps."
+    },
+    "field": {
+     "state": "source",
+     "value": "Reality at first touch: the Primordial Encounter (station 1) awakens relation. A body, mind and soul version names what is touched: sensation, perception and yearning."
+    },
+    "tensions": {
+     "state": "inconsistent",
+     "value": "The journey names its dualities: potential and actualisation, seed and flower, pattern and flow. But polarity itself, the Reflecting Mirror (self and other, light and shadow, inner and outer), is a second station 1 in the journey and II in the formula, song and mandala."
+    },
+    "dances": {
+     "state": "inconsistent",
+     "value": "The Harmonic Dance (opposites entwine, resonance arises, understanding is born) is station 2 in the journey, where the number counts its two gestures, and III in the formula, song and mandala. The station with three gestures is the Emerging Pattern: fusion, composition and a flowing current."
+    },
+    "functions": {
+     "state": "inconsistent",
+     "value": "The Crystal Form carries five gestures: intention, perception, action, expression and inheritance. It is station 5 in the journey but VIII in the formula, song and mandala, where V is the Emerging Pattern. Only perception and action come near the blueprint's inference and execution."
+    },
+    "governance": {
+     "state": "imputed",
+     "by": "claude",
+     "value": "The journey goes from 5 straight to the Bloom, marked ∞. Proposed: an earlier version, The Spiral, has a stage 8, Systemic Coherence, whose catalysts include adding value: reviewing and refining work so that it is clear, precise and beneficial to others. That self-review could serve as the journey's governance."
+    },
+    "flourishing": {
+     "state": "source",
+     "value": "The Blooming Flower: what was seed now radiates, the gift returns and a new seed is born; flower becomes seed, seed becomes flower (∞ in the journey, XIII in the formula, song and mandala)."
+    }
+   }
+  },
+  {
+   "id": "explore",
+   "titel": "Explore with an AI",
+   "type": "orientation",
+   "level": 0
+  },
+  {
+   "id": "ground-rules",
+   "titel": "Ground rules",
+   "type": "orientation",
+   "level": 0
+  },
+  {
+   "id": "geometry",
+   "titel": "Geometry",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "scaling",
+   "titel": "Scaling",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "networks",
+   "titel": "Networks",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "resonance",
+   "titel": "Resonance",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "flows",
+   "titel": "Flows",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "feedback",
+   "titel": "Feedback",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "emergence",
+   "titel": "Emergence",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "evolution",
+   "titel": "Evolution",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "information",
+   "titel": "Information",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "uncertainty",
+   "titel": "Uncertainty",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "reflexivity",
+   "titel": "Reflexivity",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "resilience",
+   "titel": "Resilience",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "agency",
+   "titel": "Agency",
+   "type": "pattern",
+   "level": "1a"
+  },
+  {
+   "id": "learning",
+   "titel": "Learning",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "adaptation",
+   "titel": "Adaptation",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "diversity",
+   "titel": "Diversity",
+   "type": "principle",
+   "level": "1a",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "id": "differentiation",
+   "titel": "Differentiation",
+   "type": "principle",
+   "level": "1a",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "id": "reciprocity",
+   "titel": "Reciprocity",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "co-evolution",
+   "titel": "Co-evolution",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "rhythm",
+   "titel": "Rhythm",
+   "type": "principle",
+   "level": "1a",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "id": "regeneration",
+   "titel": "Regeneration",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "restoration",
+   "titel": "Restoration",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "transformation",
+   "titel": "Transformation",
+   "type": "principle",
+   "level": "1a",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "id": "balance",
+   "titel": "Balance",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "coherence",
+   "titel": "Coherence",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "purpose",
+   "titel": "Purpose",
+   "type": "principle",
+   "level": "1a"
+  },
+  {
+   "id": "law-self-reflection",
+   "titel": "Self-reflection & inner harmony",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-improvement",
+   "titel": "Continuous improvement",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-imperfection",
+   "titel": "Acceptance of imperfection",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-wisdom",
+   "titel": "Wisdom & discernment",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-moderation",
+   "titel": "Moderation & balance",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-truth",
+   "titel": "Truth & non-violence",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-integrity",
+   "titel": "Integrity & responsibility",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-compassion",
+   "titel": "Connectedness & compassion",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-purpose",
+   "titel": "Purposeful action",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-beauty",
+   "titel": "Simplicity & beauty",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-restoration",
+   "titel": "Presence & restoration",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-care",
+   "titel": "Care & regeneration",
+   "type": "law",
+   "level": "1a"
+  },
+  {
+   "id": "law-harmony",
+   "titel": "Harmony with nature & the cosmos",
+   "type": "law",
+   "level": "1a"
+  }
+ ],
+ "edges": [
+  {
+   "from": "welcome",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "purpose-ethics",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "care-wellbeing",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "infrastructure-habitat",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "manufacture-craft",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "energy-systems",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "information-media",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "governance-commons",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "business-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "predator-prey-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "welcome",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "geometry",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "scaling",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "emergence",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "uncertainty",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "atlas",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "diversity",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "differentiation",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "rhythm",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "transformation",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "flourishing",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "blueprint-origins",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint-origins",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint-origins",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "blueprint-origins",
+   "to": "archetypical-journey",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "purpose-ethics",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "care-wellbeing",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "infrastructure-habitat",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "manufacture-craft",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "energy-systems",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "information-media",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "governance-commons",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "worlds",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "charter-sovereignty",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "charter-sovereignty",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "charter-sovereignty",
+   "to": "living-charter",
+   "kind": "links-to"
+  },
+  {
+   "from": "charter-sovereignty",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "charter-sovereignty",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose-ethics",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose-ethics",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose-ethics",
+   "to": "eightfold-governance",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose-ethics",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose-ethics",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "archetypical-journey",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "systematics",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "knowledge-science",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "care-wellbeing",
+   "to": "circadian-rhythms",
+   "kind": "links-to"
+  },
+  {
+   "from": "care-wellbeing",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "care-wellbeing",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "care-wellbeing",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "care-wellbeing",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "infrastructure-habitat",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "infrastructure-habitat",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "infrastructure-habitat",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "infrastructure-habitat",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "predator-prey-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "tides",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "land-ecology",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "manufacture-craft",
+   "to": "geometry",
+   "kind": "links-to"
+  },
+  {
+   "from": "manufacture-craft",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "manufacture-craft",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "manufacture-craft",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "energy-systems",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "energy-systems",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "energy-systems",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "energy-systems",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "information-media",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "information-media",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "information-media",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "information-media",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "technology-ai",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "technology-ai",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "technology-ai",
+   "to": "laws-of-software",
+   "kind": "links-to"
+  },
+  {
+   "from": "technology-ai",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "technology-ai",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "governance-commons",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "governance-commons",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "governance-commons",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "governance-commons",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "culture-education",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "culture-education",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "culture-education",
+   "to": "twelve-keys",
+   "kind": "links-to"
+  },
+  {
+   "from": "culture-education",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "culture-education",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "economy-exchange",
+   "to": "business-cycles",
+   "kind": "links-to"
+  },
+  {
+   "from": "economy-exchange",
+   "to": "worlds",
+   "kind": "links-to"
+  },
+  {
+   "from": "economy-exchange",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "economy-exchange",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "economy-exchange",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "business-cycles",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "feedback",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "networks",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "uncertainty",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "predator-prey-cycles",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "mathematical-correspondence",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "tides",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "circadian-rhythms",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "business-cycles",
+   "to": "economy-exchange",
+   "kind": "links-to"
+  },
+  {
+   "from": "business-cycles",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "business-cycles",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "mathematical-correspondence",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "feedback",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "evolution",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "business-cycles",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "mathematical-correspondence",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "circadian-rhythms",
+   "kind": "manifests",
+   "pattern": "feedback",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "tides",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "predator-prey-cycles",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "feedback",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "information",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "business-cycles",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "predator-prey-cycles",
+   "kind": "manifests",
+   "pattern": "feedback",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "tides",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "care-wellbeing",
+   "kind": "links-to"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "circadian-rhythms",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "tides",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "flows",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "geometry",
+   "kind": "exhibits",
+   "rung": "mathematical-correspondence",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "business-cycles",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "circadian-rhythms",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "predator-prey-cycles",
+   "kind": "manifests",
+   "pattern": "resonance",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "tides",
+   "to": "land-ecology",
+   "kind": "links-to"
+  },
+  {
+   "from": "tides",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "tides",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "living-charter",
+   "to": "reflexivity",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "scaling",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "resilience",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "laws-of-software",
+   "kind": "manifests",
+   "pattern": "scaling",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "eightfold-governance",
+   "kind": "manifests",
+   "pattern": "reflexivity",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "twelve-keys",
+   "kind": "manifests",
+   "pattern": "evolution",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "living-charter",
+   "to": "charter-sovereignty",
+   "kind": "links-to"
+  },
+  {
+   "from": "living-charter",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "living-charter",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "reflexivity",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "feedback",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "living-charter",
+   "kind": "manifests",
+   "pattern": "reflexivity",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "laws-of-software",
+   "kind": "manifests",
+   "pattern": "reflexivity",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "purpose-ethics",
+   "kind": "links-to"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "eightfold-governance",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "systematics",
+   "to": "emergence",
+   "kind": "exhibits",
+   "rung": "resemblance",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "systematics",
+   "to": "geometry",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "systematics",
+   "to": "scaling",
+   "kind": "exhibits",
+   "rung": "resemblance",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "systematics",
+   "to": "twelve-keys",
+   "kind": "manifests",
+   "pattern": "emergence",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "systematics",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "systematics",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "systematics",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "systematics",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "evolution",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "resemblance",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "agency",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "systematics",
+   "kind": "manifests",
+   "pattern": "emergence",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "living-charter",
+   "kind": "manifests",
+   "pattern": "evolution",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "culture-education",
+   "kind": "links-to"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "twelve-keys",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "feedback",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "resilience",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "reflexivity",
+   "kind": "exhibits",
+   "rung": "functional-correspondence",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "networks",
+   "kind": "exhibits",
+   "rung": "shared-mechanism",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "living-charter",
+   "kind": "manifests",
+   "pattern": "scaling",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "eightfold-governance",
+   "kind": "manifests",
+   "pattern": "reflexivity",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "technology-ai",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "laws-of-software",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "geometry",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "primary",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "resonance",
+   "kind": "exhibits",
+   "rung": "structural-analogy",
+   "strength": "strong",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "scaling",
+   "kind": "exhibits",
+   "rung": "resemblance",
+   "strength": "weak",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "twelve-keys",
+   "kind": "manifests",
+   "pattern": "evolution",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "systematics",
+   "kind": "manifests",
+   "pattern": "emergence",
+   "rung": "resemblance",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "knowledge-science",
+   "kind": "links-to"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "rhythm",
+   "kind": "links-to"
+  },
+  {
+   "from": "archetypical-journey",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "explore",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "explore",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "explore",
+   "to": "blueprint",
+   "kind": "links-to"
+  },
+  {
+   "from": "ground-rules",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "ground-rules",
+   "to": "explore",
+   "kind": "links-to"
+  },
+  {
+   "from": "ground-rules",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "geometry",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "geometry",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "geometry",
+   "to": "scaling",
+   "kind": "links-to"
+  },
+  {
+   "from": "geometry",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "geometry",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "scaling",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "scaling",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "scaling",
+   "to": "geometry",
+   "kind": "links-to"
+  },
+  {
+   "from": "scaling",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "scaling",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "networks",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "networks",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "networks",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "networks",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "networks",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "resonance",
+   "to": "business-cycles",
+   "kind": "manifests",
+   "rung": "structural-analogy",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "resonance",
+   "to": "predator-prey-cycles",
+   "kind": "manifests",
+   "rung": "mathematical-correspondence",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "resonance",
+   "to": "circadian-rhythms",
+   "kind": "manifests",
+   "rung": "shared-mechanism",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "resonance",
+   "to": "tides",
+   "kind": "manifests",
+   "rung": "shared-mechanism",
+   "status": "proposed",
+   "by": "claude"
+  },
+  {
+   "from": "resonance",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "resonance",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "resonance",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "resonance",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "resonance",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "flows",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "flows",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "flows",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "flows",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "flows",
+   "to": "law-beauty",
+   "kind": "links-to"
+  },
+  {
+   "from": "feedback",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "feedback",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "feedback",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "feedback",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "feedback",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "emergence",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "emergence",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "emergence",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "emergence",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "emergence",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "evolution",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "evolution",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "evolution",
+   "to": "emergence",
+   "kind": "links-to"
+  },
+  {
+   "from": "evolution",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "evolution",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "information",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "information",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "information",
+   "to": "uncertainty",
+   "kind": "links-to"
+  },
+  {
+   "from": "information",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "information",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "uncertainty",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "uncertainty",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "uncertainty",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "uncertainty",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "uncertainty",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "reflexivity",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "reflexivity",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "reflexivity",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "reflexivity",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "reflexivity",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  },
+  {
+   "from": "resilience",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "resilience",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "resilience",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "resilience",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "resilience",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "agency",
+   "to": "atlas",
+   "kind": "links-to"
+  },
+  {
+   "from": "agency",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "agency",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "agency",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "agency",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "learning",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "learning",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "learning",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "learning",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "learning",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "adaptation",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "adaptation",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "adaptation",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "adaptation",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "adaptation",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "diversity",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "diversity",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "diversity",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "diversity",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "diversity",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "differentiation",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "differentiation",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "differentiation",
+   "to": "geometry",
+   "kind": "links-to"
+  },
+  {
+   "from": "differentiation",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "differentiation",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "reciprocity",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "reciprocity",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "reciprocity",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "reciprocity",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "reciprocity",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "co-evolution",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "co-evolution",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "co-evolution",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "co-evolution",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "co-evolution",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "rhythm",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "rhythm",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "rhythm",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "rhythm",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "rhythm",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "regeneration",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "regeneration",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "regeneration",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "regeneration",
+   "to": "restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "regeneration",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "restoration",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "restoration",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "restoration",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "restoration",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "restoration",
+   "to": "law-restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "transformation",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "transformation",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "transformation",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "transformation",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "transformation",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "balance",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "balance",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "balance",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "balance",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "balance",
+   "to": "law-moderation",
+   "kind": "links-to"
+  },
+  {
+   "from": "coherence",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "coherence",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "coherence",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "coherence",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "coherence",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose",
+   "to": "flourishing",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "purpose",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-self-reflection",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-self-reflection",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-self-reflection",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-self-reflection",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-self-reflection",
+   "to": "law-wisdom",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-improvement",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-improvement",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-improvement",
+   "to": "feedback",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-improvement",
+   "to": "learning",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-improvement",
+   "to": "law-imperfection",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-imperfection",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-imperfection",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-imperfection",
+   "to": "evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-imperfection",
+   "to": "adaptation",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-imperfection",
+   "to": "law-improvement",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-wisdom",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-wisdom",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-wisdom",
+   "to": "uncertainty",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-wisdom",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-wisdom",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-moderation",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-moderation",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-moderation",
+   "to": "scaling",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-moderation",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-moderation",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-truth",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-truth",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-truth",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-truth",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-truth",
+   "to": "law-integrity",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-integrity",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-integrity",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-integrity",
+   "to": "reflexivity",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-integrity",
+   "to": "coherence",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-integrity",
+   "to": "law-purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-compassion",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-compassion",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-compassion",
+   "to": "networks",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-compassion",
+   "to": "reciprocity",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-compassion",
+   "to": "law-care",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-purpose",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-purpose",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-purpose",
+   "to": "agency",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-purpose",
+   "to": "purpose",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-purpose",
+   "to": "law-compassion",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-beauty",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-beauty",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-beauty",
+   "to": "flows",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-beauty",
+   "to": "balance",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-beauty",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-restoration",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-restoration",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-restoration",
+   "to": "resilience",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-restoration",
+   "to": "restoration",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-restoration",
+   "to": "law-truth",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-care",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-care",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-care",
+   "to": "information",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-care",
+   "to": "regeneration",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-care",
+   "to": "law-harmony",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-harmony",
+   "to": "laws",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-harmony",
+   "to": "ground-rules",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-harmony",
+   "to": "resonance",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-harmony",
+   "to": "co-evolution",
+   "kind": "links-to"
+  },
+  {
+   "from": "law-harmony",
+   "to": "law-self-reflection",
+   "kind": "links-to"
+  }
+ ]
+}

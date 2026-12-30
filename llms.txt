@@ -1,0 +1,112 @@
+# Universal Pattern Atlas
+
+> The Polymath Knowledge Architecture: a curiosity-driven, pattern-connected knowledge ecosystem, written to be explored with an AI. Three layers of claim (thirteen patterns, thirteen principles of flourishing, thirteen universal laws), thirteen worlds that deepen coil by coil, and typed connections between them. The Fibonacci Blueprint organises, connects, governs and evolves the whole.
+
+The source is https://github.com/fountain-of-love/universal-pattern-atlas. Every page is plain Markdown; reading the files directly misses nothing. Each page's front matter holds its place in the graph: type, world, spine, coil, and typed relationships to patterns and manifestations. The whole graph is in [graph.json](graph.json); the specification is [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+When you explore with a person: name the pattern, principle or law; say on which rung of the scale a connection stands (resemblance, structural analogy, functional correspondence, mathematical correspondence, shared mechanism) and its status (proposed, supported, tested, contested); say what would prove it wrong; and keep what is apart from what we ought to do. See Ground rules.
+
+## Start here
+
+- [Welcome](paginas/welcome.md): three questions, three layers, one thread.
+- [Explore with an AI](paginas/explore.md): how to give the atlas to an AI, ready-to-copy prompts, good habits.
+- [Ground rules](paginas/ground-rules.md): a pattern is a lens, not a law; the scale of connection; is and ought; the traps.
+- [Worlds](paginas/worlds.md): the thirteen worlds, keyed to the thirteen steps of the spiral; each deepens into fields, topics, concepts and phenomena.
+- [The Fibonacci Blueprint](paginas/blueprint.md): the organising pattern behind the three layers. Source: https://github.com/fountain-of-love/fibonacci-blueprint
+- [How the blueprint emerged](paginas/blueprint-origins.md): the origin story, from seven wisdoms and a book of life lessons to the thirteen worlds, with what changed and what is still open.
+
+## The thirteen worlds
+
+- [s.00 · Charter & Sovereignty](paginas/charter-sovereignty.md): founding legitimacy, consent, rights, mission.
+- [s.01a · Purpose & Ethics](paginas/purpose-ethics.md): shared ethos, codes, duties, moral compass.
+- [s.01b · Knowledge & Science](paginas/knowledge-science.md): inquiry, truth-seeking, the transmission of knowing.
+- [s.02-1 · Care & Wellbeing](paginas/care-wellbeing.md): health, safety, adaptive resilience.
+- [s.02-2 · Infrastructure & Habitat](paginas/infrastructure-habitat.md): housing, mobility, public works.
+- [s.03-1 · Land & Ecology](paginas/land-ecology.md): stewardship of place, biodiversity, natural cycles.
+- [s.03-2 · Manufacture & Craft](paginas/manufacture-craft.md): transforming matter, standards, production.
+- [s.03-3 · Energy Systems](paginas/energy-systems.md): generation, grids, flows, storage.
+- [s.05-1 · Information & Media](paginas/information-media.md): records, archives, libraries, channels of signal.
+- [s.05-2 · Technology & AI](paginas/technology-ai.md): tools, platforms, digital integrity.
+- [s.05-3 · Governance & Commons](paginas/governance-commons.md): law, civic coordination, shared resources.
+- [s.05-4 · Culture & Education](paginas/culture-education.md): story, arts, skills, transmission of meaning.
+- [s.05-5 · Economy & Exchange](paginas/economy-exchange.md): value flows, markets, reciprocity, circulation.
+
+## The first branch, all the way down
+
+- [Business cycles](paginas/business-cycles.md): Economy & Exchange, macroeconomics, a concept page with the Pattern Discovery Interface.
+- [Predator–prey cycles](paginas/predator-prey-cycles.md): Land & Ecology; the same equations as an economic growth cycle.
+- [Circadian rhythms](paginas/circadian-rhythms.md): Care & Wellbeing; an inner clock entrained by light.
+- [Tides](paginas/tides.md): Land & Ecology; forced oscillation, amplified by resonance in some bays.
+
+## Examples from the observed universal laws
+
+Concrete cases, each in its world, each presented as a working hypothesis with its sources.
+
+- [A charter that carries its values](paginas/living-charter.md): Charter & Sovereignty; thirteen articles, each with a guiding principle.
+- [Five wisdoms and an eightfold path](paginas/eightfold-governance.md): Purpose & Ethics; five plus eight in a wisdom tradition, and the blueprint's governance.
+- [Systematics: meaning in number](paginas/systematics.md): Knowledge & Science; J. G. Bennett's systems from monad to duodecad.
+- [Twelve keys: myths of becoming](paginas/twelve-keys.md): Culture & Education; a working draft across myth, civilisation and Internal Family Systems.
+- [Thirteen laws for software](paginas/laws-of-software.md): Technology & AI; the laws applied to design, development and operation.
+- [The archetypical journey](paginas/archetypical-journey.md): Knowledge & Science; seven stations on the Fibonacci numbers, written as a formula, a song and a mandala, and read back through the blueprint.
+
+## I · Descriptive: the Universal Pattern Atlas
+
+What is recurring across reality? Overview: [The patterns](paginas/atlas.md).
+
+- [Geometry, proportion & symmetry](paginas/geometry.md): form, symmetry and the shapes forces leave behind.
+- [Scaling & self-similarity](paginas/scaling.md): what changes with size and what stays the same; self-similarity, power laws, nesting.
+- [Networks & interdependence](paginas/networks.md): nodes and links; hubs, small worlds, cascades.
+- [Oscillation, resonance & cycles (a pattern portal)](paginas/resonance.md): rhythms, cycles, natural frequencies, synchronisation.
+- [Flows & circulation](paginas/flows.md): gradients drive flows; living systems keep gradients alive.
+- [Feedback & regulation](paginas/feedback.md): reinforcing and balancing loops, delay, overshoot.
+- [Emergence & self-organisation](paginas/emergence.md): simple parts, surprising wholes.
+- [Evolution & growth](paginas/evolution.md): variation, selection, retention, in and beyond biology.
+- [Information & meaning](paginas/information.md): a difference that makes a difference; signals, codes, memory, noise.
+- [Uncertainty & decision](paginas/uncertainty.md): risk, chaos and the limits of prediction; acting anyway.
+- [Reflexivity & self-awareness](paginas/reflexivity.md): systems that observe and change themselves.
+- [Resilience & renewal](paginas/resilience.md): absorb, adapt, transform; thresholds and regime shifts.
+- [Agency & intention](paginas/agency.md): things that act towards ends of their own.
+
+## II · Developmental: the Principles of Flourishing
+
+How do systems develop and maintain viability? Overview: [Flourishing](paginas/flourishing.md). Diversity, differentiation, rhythm and transformation are proposals awaiting review.
+
+- [Learning](paginas/learning.md): changing what you do because of what happened.
+- [Adaptation](paginas/adaptation.md): fitting a world that keeps changing.
+- [Diversity](paginas/diversity.md): variety as the raw material of adaptation. Proposed.
+- [Differentiation](paginas/differentiation.md): becoming distinct, so the whole can do more. Proposed.
+- [Reciprocity](paginas/reciprocity.md): giving and receiving so the relationship lasts.
+- [Co-evolution](paginas/co-evolution.md): shaping each other over time.
+- [Rhythm](paginas/rhythm.md): activity and rest, growth and dormancy. Proposed.
+- [Regeneration](paginas/regeneration.md): renewing capacity from within.
+- [Restoration](paginas/restoration.md): bringing what was damaged back towards health.
+- [Transformation](paginas/transformation.md): when adapting is not enough. Proposed.
+- [Balance](paginas/balance.md): steadiness that keeps moving.
+- [Coherence](paginas/coherence.md): parts that work together without contradiction.
+- [Purpose](paginas/purpose.md): a direction that organises effort.
+
+## III · Normative: the Thirteen Universal Laws
+
+How should we behave and make decisions? Overview: [The laws](paginas/laws.md). Source: Fountain of Love, Articles of Association, section 7.2, https://github.com/fountain-of-love/operating-model/blob/main/FOUNDATION_draft.md
+
+- [1 · Self-reflection & inner harmony](paginas/law-self-reflection.md): begin in stillness, act consciously.
+- [2 · Continuous improvement](paginas/law-improvement.md): learn through contrast.
+- [3 · Acceptance of imperfection](paginas/law-imperfection.md): evolve gracefully.
+- [4 · Wisdom & discernment](paginas/law-wisdom.md): choose with insight.
+- [5 · Moderation & balance](paginas/law-moderation.md): maintain proper proportion.
+- [6 · Truth & non-violence](paginas/law-truth.md): do no harm.
+- [7 · Integrity & responsibility](paginas/law-integrity.md): align principle with action.
+- [8 · Connectedness & compassion](paginas/law-compassion.md): weave relationships.
+- [9 · Purposeful action](paginas/law-purpose.md): serve the whole.
+- [10 · Simplicity & beauty](paginas/law-beauty.md): allow value to flow.
+- [11 · Presence & restoration](paginas/law-restoration.md): restore balance.
+- [12 · Care & regeneration](paginas/law-care.md): heal the common good.
+- [13 · Harmony with nature & the cosmos](paginas/law-harmony.md): return to wholeness.
+
+## About the site
+
+- [site.yml](site.yml): name, colours and the order of the pages.
+- [README.md](README.md): how the atlas is built and how to add a page.
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): the Knowledge Architecture Specification.
+- [graph.json](graph.json): every page and every typed relationship, generated by scripts/graph.mjs.
+- [data/spiral-polarity-map.yml](data/spiral-polarity-map.yml): light and shadow for each stage, step and passage of the spiral.

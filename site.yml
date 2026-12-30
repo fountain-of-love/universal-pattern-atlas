@@ -1,0 +1,118 @@
+# Who this site is. Together with paginas/ this is all the atlas owns; the rest comes from the sjabloon.
+# The keys are the sjabloon's (Dutch); the values are the atlas's. Invent nothing: what does not exist yet stays null.
+
+naam: Universal Pattern Atlas
+initiaal: A                 # letter in the mark while there is no icon or logo
+beeldmerk: spiraal          # an icon from the sjabloon as the mark
+logo: null
+status: in the making      # the real state; null = no status line
+merkzin: What recurs, what flourishes, how to act.
+omschrijving: An open atlas in three layers (the patterns that recur across reality, the principles of flourishing and thirteen universal laws), written to be explored with an AI.
+adres: null                 # the public address, once the site is published
+taal: en
+
+# Main colour, second colour (together the blend of hero and mark) and an accent: dark petrol green, a lighter
+# petrol, and an old gold, like gold line-work on a dark card. The gold is held just dark enough to stay legible as
+# text on the light pages (4.5:1); on the dark welcome band it lifts a little (see vorm=donker in the sjabloon).
+kleuren:
+  kleur: '#1b4a40'
+  blauw: '#245a52'
+  accent: '#ba9643'
+
+contact: null               # null = no contact address yet
+privacyverklaring: null     # null = we collect no data
+broncode: https://github.com/fountain-of-love/universal-pattern-atlas
+licentie: null              # the content licence, once chosen
+laatstNagekeken: 2026-12-30
+
+# The pages in order, each a file in paginas/. The first is the front door (Welcome, reached through the logo).
+# The top menu holds at most four pages (menu: true): the three layers and the blueprint. Everything else is
+# reached by exploring: buttons, tiles and the thread at the end of each page.
+# Then the three layers of the Polymath Knowledge Architecture, each followed by its items, and the blueprint.
+paginas:
+  - welcome
+  - atlas
+  - flourishing
+  - laws
+  - blueprint
+  - blueprint-origins
+  - worlds
+  # The thirteen worlds, on the thirteen steps of the spiral (s.00 to s.05-5)
+  - charter-sovereignty
+  - purpose-ethics
+  - knowledge-science
+  - care-wellbeing
+  - infrastructure-habitat
+  - land-ecology
+  - manufacture-craft
+  - energy-systems
+  - information-media
+  - technology-ai
+  - governance-commons
+  - culture-education
+  - economy-exchange
+  # The first branch, all the way down
+  - business-cycles
+  - predator-prey-cycles
+  - circadian-rhythms
+  - tides
+  # Examples from the observed universal laws: one per world, more to come from input/
+  - living-charter
+  - eightfold-governance
+  - systematics
+  - twelve-keys
+  - laws-of-software
+  - archetypical-journey
+  - explore
+  - ground-rules
+  # I · Descriptive: the thirteen patterns
+  - geometry
+  - scaling
+  - networks
+  - resonance
+  - flows
+  - feedback
+  - emergence
+  - evolution
+  - information
+  - uncertainty
+  - reflexivity
+  - resilience
+  - agency
+  # II · Developmental: the thirteen principles of flourishing (diversity, differentiation, rhythm, transformation proposed)
+  - learning
+  - adaptation
+  - diversity
+  - differentiation
+  - reciprocity
+  - co-evolution
+  - rhythm
+  - regeneration
+  - restoration
+  - transformation
+  - balance
+  - coherence
+  - purpose
+  # III · Normative: the thirteen universal laws
+  - law-self-reflection
+  - law-improvement
+  - law-imperfection
+  - law-wisdom
+  - law-moderation
+  - law-truth
+  - law-integrity
+  - law-compassion
+  - law-purpose
+  - law-beauty
+  - law-restoration
+  - law-care
+  - law-harmony
+
+voet:
+  zin: The Polymath Knowledge Architecture, held together by the Fibonacci Blueprint.
+  kolommen:
+    - titel: Open
+      links:
+        - [The atlas as text, llms.txt]
+        - [Source code, broncode]
+        - [Licence, licentie]
